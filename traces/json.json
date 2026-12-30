@@ -1,0 +1,7 @@
+{
+  "source": "automated_test_fixture",
+  "task": "json",
+  "event": "quarantined_output",
+  "task_name": "json_generation",
+  "reason": "Model output was not valid JSON."
+}

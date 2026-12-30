@@ -1,0 +1,13 @@
+{
+  "source": "automated_test_fixture",
+  "task": "local",
+  "event": "model_call",
+  "provider": "local",
+  "model": "qwen2.5:7b-instruct",
+  "task_name": "local_inference",
+  "attempt": 1,
+  "status": "ok",
+  "duration_seconds": 0.42,
+  "prompt_tokens": 12,
+  "completion_tokens": 18
+}

@@ -1,0 +1,8 @@
+{
+  "source": "automated_test_fixture",
+  "task": "tools",
+  "event": "tool_execution",
+  "tool": "add",
+  "hop": 1,
+  "status": "ok"
+}

@@ -1,0 +1,36 @@
+{
+  "source": "automated_test_fixture",
+  "task": "guardrails",
+  "events": [
+    {
+      "event": "model_call",
+      "task_name": "timeout_check",
+      "attempt": 1,
+      "status": "timeout",
+      "error_type": "APITimeoutError"
+    },
+    {
+      "event": "retry_scheduled",
+      "task_name": "timeout_check",
+      "attempt": 1,
+      "next_attempt": 2,
+      "delay_seconds": 0.5
+    },
+    {
+      "event": "budget_rejected",
+      "input_tokens_estimate": 6,
+      "budget": 1
+    },
+    {
+      "event": "quarantined_output",
+      "task_name": "json_generation",
+      "reason": "Model output was not valid JSON."
+    },
+    {
+      "event": "step_limit",
+      "task_name": "timeout_check",
+      "limit": 3,
+      "message": "Model retry limit reached."
+    }
+  ]
+}
